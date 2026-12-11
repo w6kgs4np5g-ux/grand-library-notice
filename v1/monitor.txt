@@ -1,24 +1,24 @@
 GLMON1
-# 送り台 1.2.0・2026-12-12 00:06・出す版: すべての版
+# 送り台 1.2.0・2026-12-12 01:24・出す版: すべての版
 mode=notice
-version=13
+version=14
 importance=alert
 update_override=0
 progress=off
 show_always=0
 show_after_join=45
 show_after_event=60
-event_id=212
+event_id=213
 event_on_join=1
 sound_voice=1
 sound_seq=chime,gentle
-ja.kicker=新技術を開発しました。
-ja.title=大図書館全体の読み込み速度が従来の５００倍以上に
-ja.subtitle=検索スピードも10秒から0.001秒ほどに短縮されます
-ja.line1=次のアップデートをお待ちくださいませ。
-ja.line2=さらに今後ワールド容量はさらに軽量化されていきます。
-ja.line3=QUESTユーザーの方が快適に読書を楽しめるように最適化も
-ja.footer=進めて参りますので今しばらくお待ちください。
+ja.kicker=やばい技術生み出しちゃいました。。。
+ja.title=冗談抜きでVRCの限界を超えるかもしれません。
+ja.subtitle=今後　ありえないことを実現していきます。
+ja.line1=ぜひ。
+ja.line2=今後もこのワールドの進化を見守っていただけると嬉しいです
+ja.line3=noatti-sama
+ja.footer=noattilabo
 en.kicker=Adding books and reference materials
 en.title=Please wait a moment
 zh.kicker=添加书籍和参考材料
