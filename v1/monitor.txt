@@ -1,31 +1,16 @@
 GLMON1
-# 送り台 1.1.0・2026-12-04 18:39・モニターを消す
-mode=off
-version=10
+# 送り台 1.2.0・2026-12-11 17:01・出す版: すべての版
+mode=notice
+version=11
 importance=update
 update_override=0
 progress=off
 show_always=0
 show_after_join=45
 show_after_event=60
-ja.kicker=大図書館・お知らせ
-ja.title=本日（12月4日）中に、大型アップデートを予定しています
-ja.subtitle=いま作っているもの（できたものから順にお届けします）
-ja.line1=読み終えた本の記録の直し・読破済みの表示・本を手に持って読む
-ja.line2=木の箱のエレベーターと魔法陣・空からたまに降る新聞・分野ごとの棚
-ja.line3=QV ペンの直し・光線で押せる所を増やす・夜はお知らせの音を止める
-ja.footer=12月3日、人が書いた本を約 1.1 万冊並べました ・ noattilabo.com
-en.kicker=Grand Library · Notice
-en.title=A major update is planned for today (Dec 4)
-en.subtitle=What we are building now (rolling out as each part is ready)
-en.line1=Fixing read-book records, a Finished mark, holding a book in your hand
-en.line2=A wooden lift and magic circles, newspapers drifting from above, genre shelves
-en.line3=QV pen fix, more laser-pointable buttons, quiet notices at night
-en.footer=Dec 3: about 11,000 human-written books added · noattilabo.com
-zh.kicker=大图书馆 · 通知
-zh.title=预计今天（12月4日）内进行大型更新
-zh.subtitle=正在制作的内容（完成后依次上线）
-zh.line1=修正读完记录 · 已读完标记 · 可手持阅读书本
-zh.line2=木箱电梯与魔法阵 · 偶尔从空中飘落的报纸 · 按类别分的书架
-zh.line3=修正QV笔 · 更多可用光线点击的按钮 · 夜间通知静音
-zh.footer=12月3日新增约1.1万册由人撰写的书籍 · noattilabo.com
+ja.kicker=図鑑や絵本を追加しています
+ja.title=少々お待ちください。
+en.kicker=Adding books and reference materials
+en.title=Please wait a moment
+zh.kicker=添加书籍和参考材料
+zh.title=请稍等
