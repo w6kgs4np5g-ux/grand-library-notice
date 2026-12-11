@@ -1,15 +1,17 @@
 GLMON1
-# 送り台 1.2.0・2026-12-11 17:01・出す版: すべての版
+# 送り台 1.2.0・2026-12-11 23:55・出す版: すべての版
 mode=notice
-version=11
-importance=update
+version=12
+importance=alert
 update_override=0
 progress=off
 show_always=0
 show_after_join=45
 show_after_event=60
-ja.kicker=図鑑や絵本を追加しています
-ja.title=少々お待ちください。
+ja.kicker=新技術を開発しました。
+ja.title=大図書館全体の読み込み速度が従来の５００倍以上に
+ja.subtitle=検索スピードも10秒から0.001秒ほどに短縮されます
+ja.line1=次のアップデートをお待ちくださいませ。
 en.kicker=Adding books and reference materials
 en.title=Please wait a moment
 zh.kicker=添加书籍和参考材料
