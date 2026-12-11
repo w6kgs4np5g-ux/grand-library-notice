@@ -1,35 +1,20 @@
 GLMON1
-# 送り台 1.2.0・2026-12-12 01:24・出す版: すべての版
+# 送り台 1.2.0・2026-12-12 02:51・出す版: すべての版
 mode=notice
-version=15
+version=16
 importance=alert
 update_override=0
 progress=off
 show_always=0
 show_after_join=45
 show_after_event=60
-event_id=214
+event_id=215
 event_on_join=1
 sound_voice=1
 sound_seq=chime,gentle
-ja.kicker=やばい技術生み出しちゃいました。。。
-ja.title=冗談抜きでVRCの限界を超えるかもしれません。
-ja.subtitle=今後　ありえないことを実現していきます。
-ja.line1=ぜひ。
-ja.line2=今後もこのワールドの進化を見守っていただけると嬉しいです
-ja.line3=noatti-sama
-ja.footer=noattilabo
-en.kicker=You made some amazing tech breakthroughs...
-en.title=You might break the limits of VRChat.
-en.subtitle=We will achieve things that are impossible to realize in the future.
-en.line1=Please.
-en.line2=We would be grateful if you could keep an eye on the evolution of this world.
-en.line3=noatti-sama
-en.footer=noattilabo
-zh.kicker=你制造了一些令人惊叹的技术突破...
-zh.title=你可能会打破VRChat的极限。
-zh.subtitle=我们将实现未来不可能实现的事情。
-zh.line1=请。
-zh.line2=我们期待您能持续关注这个世界的演变。
-zh.line3=noatti-sama
-zh.footer=noattilabo
+ja.kicker=リアルタイム同期実験
+ja.title=X
+en.kicker=Real-time Sync Experiment
+en.title=X
+zh.kicker=实时同步实验
+zh.title=X
